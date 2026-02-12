@@ -19,14 +19,14 @@ export default function Hero() {
                 variant="" 
                 size="lg" 
                 href="#contact" 
-                className="border-2 border-neutral-900 hover:bg-green-300 transition-colors px-10 py-4 rounded-full w-full sm:w-auto"
+                className="border-2 border-neutral-900 hover:bg-green-300 transition-colors px-10 py-4 rounded-full w-full sm:w-auto mb-10"
               >
                 Connect With Me
               </Button>
             </div>
           </div>
           <div className="order-1 md:order-2 flex justify-center md:justify-end w-full">
-            <div className="relative w-[280px] h-[400px] sm:w-[320px] sm:h-[480px] md:w-[450px] md:h-[600px] rounded-t-full overflow-hidden shadow-sm border-[8px] md:border-[12px] border-white bg-neutral-100">
+            <div className="relative w-[280px] h-[400px] sm:w-[320px] sm:h-[480px] md:w-[450px] md:h-[600px] rounded-t-full overflow-hidden shadow-sm border-[8px] md:border-[12px] border-white bg-neutral-100 mb-4 mt-2">
               <img 
                 src="Dr. Maya Reynolds.png" 
                 alt="Dr. Maya Reynolds - Psychologist in Santa Monica" 
